@@ -9,7 +9,7 @@ const products = [
     url: "https://carbonsight.xyz",
     subline: "Planetary-scale verification.",
     description:
-      "Foundational AI alignment applied to high-fidelity climate data. Mathematically verified, ecologically aligned.",
+      "AI helps check climate data carefully and guide decisions that are better for the planet.",
   },
   {
     id: "nurseflow",
