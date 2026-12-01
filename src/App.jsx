@@ -150,7 +150,12 @@ function App() {
           <div className="hero-footer"><span>Scroll to explore</span><span>Global</span><span>↓</span></div>
         </section>
 
-        <div className="ticker" aria-hidden="true"><div>Infrastructure <b>✦</b> Intelligence <b>✦</b> Alignment <b>✦</b> Infrastructure <b>✦</b> Intelligence <b>✦</b> Alignment <b>✦</b></div></div>
+        <div className="ticker" aria-hidden="true">
+          <div className="ticker-track">
+            <span className="ticker-copy">Infrastructure <b>✦</b> Intelligence <b>✦</b> Alignment <b>✦</b></span>
+            <span className="ticker-copy">Infrastructure <b>✦</b> Intelligence <b>✦</b> Alignment <b>✦</b></span>
+          </div>
+        </div>
 
         <section className="product-section product-carbon" id="carbonsight">
           <div className="section-inner">
