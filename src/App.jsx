@@ -15,7 +15,7 @@ const products = [
     id: "nurseflow",
     index: "02",
     name: "Nurseflow.",
-    url: "https://github.com/alexajunior/NurseFlow",
+    url: "https://nurseflow.onbraveon.tech",
     subline: "Care, unburdened.",
     description:
       "Silent, predictive intelligence for clinical workflows. Nurseflow absorbs the administrative friction so nurses can focus entirely on human care.",
