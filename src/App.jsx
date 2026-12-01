@@ -12,17 +12,8 @@ const products = [
       "Foundational AI alignment applied to high-fidelity climate data. Mathematically verified, ecologically aligned.",
   },
   {
-    id: "refractor",
-    index: "02",
-    name: "Baseline Refractor Assistant.",
-    url: "https://github.com/alexajunior/baseline-refactor-assistant",
-    subline: "Legacy code, crystallized.",
-    description:
-      "Stop drowning in technical debt. Localized AI untangles monolithic architectures and refracts complex logic into optimized, maintainable components.",
-  },
-  {
     id: "nurseflow",
-    index: "03",
+    index: "02",
     name: "Nurseflow.",
     url: "https://github.com/alexajunior/NurseFlow",
     subline: "Care, unburdened.",
@@ -30,10 +21,10 @@ const products = [
       "Silent, predictive intelligence for clinical workflows. Nurseflow absorbs the administrative friction so nurses can focus entirely on human care.",
   },
   {
-    id: "aerohealth",
-    index: "04",
-    name: "AeroHealth App.",
-    url: "https://github.com/alexajunior/AeroHealth-Mobile-App",
+    id: "inhala",
+    index: "03",
+    name: "Inhala.",
+    url: "https://inhala.onbraveon.tech",
     subline: "The air you breathe, quantified.",
     description:
       "Real-time analysis of your environment, detecting invisible impurities and delivering immediate, actionable safety insights wherever you go.",
@@ -73,19 +64,6 @@ function ClimateVisual() {
         <i className="map-point point-one" /><i className="map-point point-two" /><i className="map-point point-three" />
       </div>
       <div className="visual-footer"><span>Global carbon index</span><strong>−12.8%</strong><span className="trend">↘ 4.2% this month</span></div>
-    </div>
-  );
-}
-
-function CodeVisual() {
-  return (
-    <div className="code-visual visual-shell" aria-label="Baseline Refractor Assistant code transformation">
-      <div className="code-window-top"><i /><i /><i /><span>refractor / src</span></div>
-      <div className="code-columns">
-        <div className="code-pane"><small>BEFORE</small><code><em>class</em> Monolith &#123;<br />  <b>async</b> process(data) &#123;<br />    <span>if</span> (data.valid) &#123;<br />      <span>return</span> this.db<br />        .query(data)<br />        .then(this.normalize)<br />        .then(this.notify)<br />    &#125;<br />  &#125;<br />&#125;</code></div>
-        <div className="prism"><span>✦</span></div>
-        <div className="code-pane after"><small>AFTER</small><code><em>export</em> <b>const</b> processData =<br />  pipe(validate,<br />    queryDatabase,<br />    normalize,<br />    notifyTeam);<br /><br /><span>// composable by design</span></code></div>
-      </div>
     </div>
   );
 }
@@ -181,27 +159,23 @@ function App() {
           </div>
         </section>
 
-        <section className="product-section split-product" id="refractor">
-          <div className="section-inner split-layout"><Reveal><div className="product-copy"><div className="product-label"><span>{products[1].index}</span><span>DEVELOPER INTELLIGENCE</span></div><h2>{products[1].name}</h2><p className="product-subline">{products[1].subline}</p><p className="product-description">{products[1].description}</p><a className="text-link" href={products[1].url} target="_blank" rel="noreferrer">Open the assistant <Arrow /></a></div></Reveal><Reveal delay={0.15}><CodeVisual /></Reveal></div>
-        </section>
-
         <section className="product-section split-product" id="nurseflow">
-          <div className="section-inner split-layout reversed"><Reveal><NurseVisual /></Reveal><Reveal delay={0.15}><div className="product-copy"><div className="product-label"><span>{products[2].index}</span><span>OPERATIONAL AI</span></div><h2>{products[2].name}</h2><p className="product-subline">{products[2].subline}</p><p className="product-description">{products[2].description}</p><a className="text-link" href={products[2].url} target="_blank" rel="noreferrer">Open Nurseflow <Arrow /></a></div></Reveal></div>
+          <div className="section-inner split-layout reversed"><Reveal><NurseVisual /></Reveal><Reveal delay={0.15}><div className="product-copy"><div className="product-label"><span>{products[1].index}</span><span>OPERATIONAL AI</span></div><h2>{products[1].name}</h2><p className="product-subline">{products[1].subline}</p><p className="product-description">{products[1].description}</p><a className="text-link" href={products[1].url} target="_blank" rel="noreferrer">Open Nurseflow <Arrow /></a></div></Reveal></div>
         </section>
 
-        <section className="product-section aero-section" id="aerohealth">
-          <div className="section-inner aero-inner"><Reveal><div className="aero-copy"><div className="product-label"><span>{products[3].index}</span><span>PERSONAL INTELLIGENCE</span></div><h2>{products[3].name}</h2><p className="product-subline">{products[3].subline}</p><p className="product-description">{products[3].description}</p><a className="text-link" href={products[3].url} target="_blank" rel="noreferrer">Open AeroHealth <Arrow /></a></div></Reveal><Reveal delay={0.2}><AeroVisual /></Reveal></div>
+        <section className="product-section aero-section" id="inhala">
+          <div className="section-inner aero-inner"><Reveal><div className="aero-copy"><div className="product-label"><span>{products[2].index}</span><span>PERSONAL INTELLIGENCE</span></div><h2>{products[2].name}</h2><p className="product-subline">{products[2].subline}</p><p className="product-description">{products[2].description}</p><a className="text-link" href={products[2].url} target="_blank" rel="noreferrer">Visit Inhala <Arrow /></a></div></Reveal><Reveal delay={0.2}><AeroVisual /></Reveal></div>
         </section>
 
         <section className="labs-section" id="labs">
-          <div className="section-inner"><Reveal><div className="product-label"><span>05</span><span>THE EXPERIMENTAL WING</span></div><h2>Where the next<br /><span>signal begins.</span></h2></Reveal><div className="bento-grid"><Reveal delay={0.05}><article className="bento-card bento-large"><span>BRAVEON TECH LABS / 01</span><h3>Low-level thinking.<br />High-impact systems.</h3><p>C programming, algorithm optimization, and exoskeleton hardware research.</p><i>↗</i><div className="bento-graphic"><span /><span /><span /></div></article></Reveal><Reveal delay={0.1}><article className="bento-card bento-offline"><span>BUILD WITHOUT WIFI / 02</span><h3>Building beyond<br />the signal.</h3><p>The offline-first engineering newsletter.</p><i>↗</i></article></Reveal><Reveal delay={0.15}><article className="bento-card bento-audio"><span>BRAVEON AUDIO / 03</span><h3>Sound for<br />the future.</h3><p>Creative audio engineering and sonic branding.</p><i>↗</i><div className="waveform"><b /><b /><b /><b /><b /><b /><b /><b /><b /></div></article></Reveal></div></div>
+          <div className="section-inner"><Reveal><div className="product-label"><span>04</span><span>THE EXPERIMENTAL WING</span></div><h2>Where the next<br /><span>signal begins.</span></h2></Reveal><div className="bento-grid"><Reveal delay={0.05}><article className="bento-card bento-large"><span>BRAVEON TECH LABS / 01</span><h3>Low-level thinking.<br />High-impact systems.</h3><p>C programming, algorithm optimization, and exoskeleton hardware research.</p><i>↗</i><div className="bento-graphic"><span /><span /><span /></div></article></Reveal><Reveal delay={0.1}><article className="bento-card bento-offline"><span>BUILD WITHOUT WIFI / 02</span><h3>Building beyond<br />the signal.</h3><p>The offline-first engineering newsletter.</p><i>↗</i></article></Reveal></div></div>
         </section>
 
         <section className="contact-section" id="contact">
           <div className="section-inner contact-layout">
             <Reveal>
               <div className="contact-copy">
-                <div className="product-label"><span>06</span><span>START A CONVERSATION</span></div>
+                <div className="product-label"><span>05</span><span>START A CONVERSATION</span></div>
                 <h2>Bring us the<br /><span>impossible.</span></h2>
                 <p>Tell us what you are building, what is broken, or what should exist next. We will get back to you shortly.</p>
               </div>

@@ -82,6 +82,9 @@ footer { display: grid; grid-template-columns: 1fr 2fr 1fr; align-items: center;
 @media (max-width: 560px) { .section-inner { width: min(100% - 36px, 1160px); }.hero-footer { font-size: 8px; }.hero-footer span:nth-child(2) { display: none; }.product-section h2, .labs-section h2 { font-size: 3.6rem; }.climate-map { min-height: 300px; }.visual-footer { flex-wrap: wrap; }.visual-footer strong { margin-left: 0; }.code-columns { grid-template-columns: 1fr; }.code-pane { min-height: 235px; }.prism { display: none; }.nurse-visual { min-height: 450px; }.tablet { min-height: 430px; transform: rotate(-2deg) scale(.88); }.aero-visual { min-height: 550px; }.phone { transform: rotate(7deg) scale(.9); }.bento-large h3 { font-size: 34px; }.contact-section { padding: 100px 0; }.contact-layout { grid-template-columns: 1fr; gap: 55px; }.contact-form { padding: 22px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
 
+.bento-grid { grid-template-rows: 340px; }
+.bento-large { grid-row: auto; }
+
 /* Braveon brand system: signal red, white space, and quiet ink. */
 :root { color: #111111; background: #ffffff; }
 html, body, .app { background: #ffffff; }
