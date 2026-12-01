@@ -9,7 +9,7 @@ const products = [
     url: "https://carbonsight.xyz",
     subline: "Planetary-scale verification.",
     description:
-      "AI helps check climate data carefully and guide decisions that are better for the planet.",
+      "An offline-first platform that helps you understand the carbon footprint of what you buy and make informed choices for a healthier environment.",
   },
   {
     id: "nurseflow",
